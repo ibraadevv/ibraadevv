@@ -1,5 +1,5 @@
 👋 Hi, I’m @ibraadevv 👨🏾‍💻
-A backend-oriented Web Developer transitioned into the cybersecurity field. My experience lies in debugging, refactoring, and maintaining web applications under production environments, always with an eye on code quality and security.
+A backend-oriented Web Developer. My experience lies in debugging, refactoring, and maintaining web applications under production environments, always with an eye on code quality and security.
 
 - 🛠️ **Current Stack:** Java, JS, PHP, Laravel, MySQL, and Bash.
 - 🔒 **Focus:** Specializing in Application Security (AppSec) and secure development workflows.
